@@ -1,0 +1,27 @@
+<idea-plugin>
+  <version>1.0.0</version>
+  <idea-version since-build="241" until-build="253.*" />
+  <id>com.yourname.claude-code-plugin</id>
+  <name>Claude Code</name>
+  <vendor email="yourname@example.com" url="https://github.com/yourname">YourName</vendor>
+  <description><![CDATA[Claude AI assistant inside IntelliJ IDEA, similar to VSCode Claude Code extension.
+        Provides chat interface, code review, diff preview, and AI-powered coding assistance.]]></description>
+  <depends>com.intellij.modules.platform</depends>
+  <depends>com.intellij.modules.java</depends>
+  <depends>org.jetbrains.kotlin</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <toolWindow id="Claude" anchor="right" factoryClass="com.yourname.claude.ui.ClaudeToolWindowFactory" />
+    <applicationConfigurable groupId="tools" displayName="Claude Code" instance="com.yourname.claude.config.ClaudeConfigurable" />
+    <applicationService serviceImplementation="com.yourname.claude.config.ClaudeSettings" />
+    <applicationService serviceImplementation="com.yourname.claude.config.ChatHistoryService" />
+    <applicationService serviceImplementation="com.yourname.claude.context.ContextManager" />
+    <applicationService serviceImplementation="com.yourname.claude.api.ClaudeApiClient" />
+    <applicationService serviceImplementation="com.yourname.claude.api.LocalClaudeClient" />
+    <applicationService serviceImplementation="com.yourname.claude.api.ClaudeService" />
+  </extensions>
+  <actions>
+    <action id="Claude.SendToClaude" class="com.yourname.claude.ui.SendToClaudeAction" text="Send to Claude" description="Send selected code to Claude">
+      <add-to-group group-id="EditorPopupMenu" anchor="last" />
+    </action>
+  </actions>
+</idea-plugin>

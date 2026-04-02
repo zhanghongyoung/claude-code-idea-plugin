@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Created-By: Gradle 7.6
+Build-JVM: 17.0.7 (Oracle Corporation 17.0.7+8-LTS-224)
+Version: 1.0.0
+Build-Plugin: Gradle IntelliJ Plugin
+Build-Plugin-Version: 1.10.0
+Build-OS: Windows 11 10.0 amd64
+Build-SDK: 2024.1-IC
+

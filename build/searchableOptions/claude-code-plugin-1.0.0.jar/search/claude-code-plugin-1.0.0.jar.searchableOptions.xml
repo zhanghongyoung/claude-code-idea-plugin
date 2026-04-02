@@ -1,0 +1,83 @@
+<options>
+  <configurable id="preferences.keymap" configurable_name="Keymap">
+    <option name="claude" path="ActionManager" hit="Send selected code to Claude" />
+    <option name="code" path="ActionManager" hit="Send selected code to Claude" />
+    <option name="selected" path="ActionManager" hit="Send selected code to Claude" />
+    <option name="send" path="ActionManager" hit="Send selected code to Claude" />
+    <option name="to" path="ActionManager" hit="Send selected code to Claude" />
+    <option name="claude" path="ActionManager" hit="Send to Claude" />
+    <option name="send" path="ActionManager" hit="Send to Claude" />
+    <option name="to" path="ActionManager" hit="Send to Claude" />
+  </configurable>
+  <configurable id="com.yourname.claude.config.ClaudeConfigurable" configurable_name="Claude Code">
+    <option name="api" hit="API Key:" />
+    <option name="key" hit="API Key:" />
+    <option name="anthropic" hit="API endpoint, e.g., https://api.anthropic.com (only for API mode)" />
+    <option name="api" hit="API endpoint, e.g., https://api.anthropic.com (only for API mode)" />
+    <option name="com" hit="API endpoint, e.g., https://api.anthropic.com (only for API mode)" />
+    <option name="e" hit="API endpoint, e.g., https://api.anthropic.com (only for API mode)" />
+    <option name="endpoint" hit="API endpoint, e.g., https://api.anthropic.com (only for API mode)" />
+    <option name="for" hit="API endpoint, e.g., https://api.anthropic.com (only for API mode)" />
+    <option name="g" hit="API endpoint, e.g., https://api.anthropic.com (only for API mode)" />
+    <option name="https" hit="API endpoint, e.g., https://api.anthropic.com (only for API mode)" />
+    <option name="mode" hit="API endpoint, e.g., https://api.anthropic.com (only for API mode)" />
+    <option name="only" hit="API endpoint, e.g., https://api.anthropic.com (only for API mode)" />
+    <option name="automatically" hit="Automatically collect code context" />
+    <option name="code" hit="Automatically collect code context" />
+    <option name="collect" hit="Automatically collect code context" />
+    <option name="context" hit="Automatically collect code context" />
+    <option name="base" hit="Base URL:" />
+    <option name="url" hit="Base URL:" />
+    <option name="claude" hit="Claude Code" />
+    <option name="code" hit="Claude Code" />
+    <option name="cli" hit="Local CLI Path:" />
+    <option name="local" hit="Local CLI Path:" />
+    <option name="path" hit="Local CLI Path:" />
+    <option name="context" hit="Max Context Tokens:" />
+    <option name="max" hit="Max Context Tokens:" />
+    <option name="tokens" hit="Max Context Tokens:" />
+    <option name="model" hit="Model:" />
+    <option name="claude" hit="Path to claude-code executable (e.g., claude.exe, claude-code)" />
+    <option name="claude-code" hit="Path to claude-code executable (e.g., claude.exe, claude-code)" />
+    <option name="e" hit="Path to claude-code executable (e.g., claude.exe, claude-code)" />
+    <option name="exe" hit="Path to claude-code executable (e.g., claude.exe, claude-code)" />
+    <option name="executable" hit="Path to claude-code executable (e.g., claude.exe, claude-code)" />
+    <option name="g" hit="Path to claude-code executable (e.g., claude.exe, claude-code)" />
+    <option name="path" hit="Path to claude-code executable (e.g., claude.exe, claude-code)" />
+    <option name="to" hit="Path to claude-code executable (e.g., claude.exe, claude-code)" />
+    <option name="ai" hit="Select AI model (only for API mode)" />
+    <option name="api" hit="Select AI model (only for API mode)" />
+    <option name="for" hit="Select AI model (only for API mode)" />
+    <option name="mode" hit="Select AI model (only for API mode)" />
+    <option name="model" hit="Select AI model (only for API mode)" />
+    <option name="only" hit="Select AI model (only for API mode)" />
+    <option name="select" hit="Select AI model (only for API mode)" />
+    <option name="seconds" hit="Timeout (seconds):" />
+    <option name="timeout" hit="Timeout (seconds):" />
+    <option name="claude" hit="Use local Claude Code CLI (like VSCode)" />
+    <option name="cli" hit="Use local Claude Code CLI (like VSCode)" />
+    <option name="code" hit="Use local Claude Code CLI (like VSCode)" />
+    <option name="like" hit="Use local Claude Code CLI (like VSCode)" />
+    <option name="local" hit="Use local Claude Code CLI (like VSCode)" />
+    <option name="use" hit="Use local Claude Code CLI (like VSCode)" />
+    <option name="vscode" hit="Use local Claude Code CLI (like VSCode)" />
+    <option name="anthropic" hit="Your Claude API key from console.anthropic.com (only for API mode)" />
+    <option name="api" hit="Your Claude API key from console.anthropic.com (only for API mode)" />
+    <option name="claude" hit="Your Claude API key from console.anthropic.com (only for API mode)" />
+    <option name="com" hit="Your Claude API key from console.anthropic.com (only for API mode)" />
+    <option name="console" hit="Your Claude API key from console.anthropic.com (only for API mode)" />
+    <option name="for" hit="Your Claude API key from console.anthropic.com (only for API mode)" />
+    <option name="from" hit="Your Claude API key from console.anthropic.com (only for API mode)" />
+    <option name="key" hit="Your Claude API key from console.anthropic.com (only for API mode)" />
+    <option name="mode" hit="Your Claude API key from console.anthropic.com (only for API mode)" />
+    <option name="only" hit="Your Claude API key from console.anthropic.com (only for API mode)" />
+    <option name="your" hit="Your Claude API key from console.anthropic.com (only for API mode)" />
+    <option name="ark-code-latest" hit="ark-code-latest" />
+    <option name="claude-3-opus" hit="claude-3-opus" />
+    <option name="claude-3-sonnet" hit="claude-3-sonnet" />
+    <option name="2" hit="deepseek-v3.2" />
+    <option name="deepseek-v3" hit="deepseek-v3.2" />
+    <option name="5" hit="kimi-k2.5" />
+    <option name="kimi-k2" hit="kimi-k2.5" />
+  </configurable>
+</options>

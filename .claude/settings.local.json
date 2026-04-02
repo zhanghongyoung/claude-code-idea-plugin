@@ -1,0 +1,39 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where claude-code:*)",
+      "Bash(where claude:*)",
+      "Bash(claude.exe --version)",
+      "Bash(claude.exe --help)",
+      "Bash(claude.exe chat:*)",
+      "Bash(claude.exe --print)",
+      "Bash(claude.exe --print --output-format=stream-json)",
+      "Bash(where bash:*)",
+      "Bash(where git-bash:*)",
+      "Bash(find /c -name bash.exe)",
+      "Bash(where git:*)",
+      "Bash(./gradlew compileKotlin)",
+      "Bash(gradle compileKotlin)",
+      "Bash(./gradlew buildPlugin)",
+      "Bash(gradle:*)",
+      "Bash(env)",
+      "Bash(cmd /c \"where gradle\" 2>/dev/null)",
+      "Bash(curl:*)",
+      "Bash(./gradlew tasks:*)",
+      "Bash(./gradlew --no-daemon tasks)",
+      "Bash(./gradlew --stop 2>&1)",
+      "Bash(timeout 30 ./gradlew build -x test --no-daemon)",
+      "Bash(timeout 60 ./gradlew dependencies --no-daemon)",
+      "Bash(timeout 30 ./gradlew dependencies --no-daemon)",
+      "Bash(find /c/Users/22242/.gradle -name *.jar -type f)",
+      "Bash(timeout 30 ./gradlew build --offline --no-daemon)",
+      "Bash(timeout 45 ./gradlew dependencies --no-daemon)",
+      "Bash(timeout 60 ./gradlew buildPlugin --no-daemon)",
+      "Bash(timeout 120 ./gradlew buildPlugin --no-daemon)",
+      "Bash(./gradlew clean:*)",
+      "Bash(./gradlew compileKotlin --no-daemon)",
+      "Bash(./gradlew buildPlugin --no-daemon)",
+      "Bash(timeout 120 ./gradlew runIde --no-daemon)"
+    ]
+  }
+}
